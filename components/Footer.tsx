@@ -1,6 +1,8 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
+import Logo from '@/Images/Logo.png'
 import { motion } from 'framer-motion'
 import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Instagram, Github } from 'lucide-react'
 
@@ -51,11 +53,8 @@ const Footer = () => {
               transition={{ duration: 0.5 }}
               className="space-y-4"
             >
-              <div className="flex items-center space-x-2">
-                <div className="w-8 h-8 bg-gradient-to-r from-accent-500 to-accent-600 rounded-lg flex items-center justify-center">
-                  <span className="text-white font-bold text-sm">V</span>
-                </div>
-                <span className="text-xl font-bold">VaultCrest</span>
+              <div className="flex items-center">
+                <Image src={Logo} alt="VaultCrest logo" width={44} height={44} className="w-10 h-10 md:w-12 md:h-12 object-contain" />
               </div>
               <p className="text-gray-300 text-sm leading-relaxed">
                 Empowering businesses with innovative IT solutions. We transform ideas into digital reality with cutting-edge technology and expert guidance.

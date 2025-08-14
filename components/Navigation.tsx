@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
+import Logo from '@/Images/Logo.png'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X, ChevronDown } from 'lucide-react'
 
@@ -57,11 +59,8 @@ const Navigation = () => {
             whileHover={{ scale: 1.05 }}
             className="flex-shrink-0"
           >
-            <Link href="/" className="flex items-center space-x-2 group">
-              <div className="w-8 h-8 bg-gradient-to-r from-secondary-500 to-secondary-600 rounded-lg flex items-center justify-center animate-glow card-3d">
-                <span className="text-white font-bold text-sm font-display">V</span>
-              </div>
-              <span className="text-xl font-bold text-white font-heading group-hover:text-secondary-400 transition-colors">VaultCrest</span>
+            <Link href="/" className="flex items-center group">
+              <Image src={Logo} alt="VaultCrest logo" width={48} height={48} className="w-10 h-10 md:w-12 md:h-12 object-contain" priority />
             </Link>
           </motion.div>
 
